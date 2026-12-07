@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Database & Local Data
+*.db
+*.sqlite
+*.sqlite3
+ml_engine/data/raw/*.csv
+ml_engine/data/processed/*.csv
+ml_engine/artifacts/models/*.joblib
+ml_engine/artifacts/preprocessors/*.joblib
+ml_engine/reports/figures/*.png
+ml_engine/reports/scored_leads/*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

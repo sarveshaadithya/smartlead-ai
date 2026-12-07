@@ -1,0 +1,102 @@
+[
+  {
+    "feature": "Lead Origin_Lead Add Form",
+    "importance": 0.146866
+  },
+  {
+    "feature": "Lead Source_Reference",
+    "importance": 0.118559
+  },
+  {
+    "feature": "What matters most to you in choosing a course_Better Career Prospects",
+    "importance": 0.08064
+  },
+  {
+    "feature": "Lead Profile_Potential Lead",
+    "importance": 0.0734
+  },
+  {
+    "feature": "What matters most to you in choosing a course_Missing",
+    "importance": 0.054395
+  },
+  {
+    "feature": "Total Time Spent on Website",
+    "importance": 0.046102
+  },
+  {
+    "feature": "What is your current occupation_Working Professional",
+    "importance": 0.044307
+  },
+  {
+    "feature": "Last Activity_SMS Sent",
+    "importance": 0.040348
+  },
+  {
+    "feature": "Last Activity_Olark Chat Conversation",
+    "importance": 0.022673
+  },
+  {
+    "feature": "Do Not Email_Yes",
+    "importance": 0.015054
+  },
+  {
+    "feature": "Lead Profile_Student of SomeSchool",
+    "importance": 0.014196
+  },
+  {
+    "feature": "has_email_opt_out",
+    "importance": 0.013356
+  },
+  {
+    "feature": "Lead Source_Welingak Website",
+    "importance": 0.012098
+  },
+  {
+    "feature": "Last Activity_Email Opened",
+    "importance": 0.011793
+  },
+  {
+    "feature": "TotalVisits",
+    "importance": 0.011496
+  },
+  {
+    "feature": "Specialization_Missing",
+    "importance": 0.011024
+  },
+  {
+    "feature": "Do Not Email_No",
+    "importance": 0.010958
+  },
+  {
+    "feature": "Lead Source_Olark Chat",
+    "importance": 0.010553
+  },
+  {
+    "feature": "Country_Missing",
+    "importance": 0.01003
+  },
+  {
+    "feature": "What is your current occupation_Missing",
+    "importance": 0.009699
+  },
+  {
+    "feature": "Lead Source_Direct Traffic",
+    "importance": 0.009509
+  },
+  {
+    "feature": "What is your current occupation_Unemployed",
+    "importance": 0.009376
+  },
+  {
+    "feature": "Lead Origin_Landing Page Submission",
+    "importance": 0.009327
+  },
+  {
+    "feature": "avg_time_per_visit",
+    "importance": 0.008735
+  },
+  {
+    "feature": "Page Views Per Visit",
+    "importance": 0.008509
+  }
+]

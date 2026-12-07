@@ -1,0 +1,48 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: smartlead_postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-smartlead_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-smartlead_pass}
+      POSTGRES_DB: ${POSTGRES_DB:-smartlead_db}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ../database/init.sql:/docker-entrypoint-initdb.d/01_init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-smartlead_user} -d ${POSTGRES_DB:-smartlead_db}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile.backend
+    container_name: smartlead_backend
+    environment:
+      DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER:-smartlead_user}:${POSTGRES_PASSWORD:-smartlead_pass}@postgres:5432/${POSTGRES_DB:-smartlead_db}
+      SECRET_KEY: ${SECRET_KEY:-smartlead-docker-secret-key-override-in-production}
+      CORS_ORIGINS: http://localhost:3000,http://localhost:5173
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ../ml_engine:/app/ml_engine
+
+  frontend:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile.frontend
+    container_name: smartlead_frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:

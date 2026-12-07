@@ -1,0 +1,84 @@
+project:
+  name: "SmartLead AI"
+  version: "1.0.0"
+  random_state: 42
+
+dataset:
+  raw_path: "ml_engine/data/raw/Leads.csv"
+  processed_dir: "ml_engine/data/processed"
+  expected_columns_count: 37
+  target_column: "Converted"
+  identifier_columns:
+    - "Prospect ID"
+    - "Lead Number"
+  leakage_columns:
+    - "Tags"
+    - "Lead Quality"
+    - "Last Notable Activity"
+    - "Asymmetrique Activity Index"
+    - "Asymmetrique Profile Index"
+    - "Asymmetrique Activity Score"
+    - "Asymmetrique Profile Score"
+  constant_columns:
+    - "Magazine"
+    - "Receive More Updates About Our Courses"
+    - "Update me on Supply Chain Content"
+    - "Get updates on DM Content"
+    - "I agree to pay the amount through cheque"
+  high_missing_threshold: 0.45
+  rare_category_min_freq: 0.01
+
+split:
+  test_size: 0.15
+  val_size: 0.15
+  stratify: true
+
+features:
+  numeric_columns:
+    - "TotalVisits"
+    - "Total Time Spent on Website"
+    - "Page Views Per Visit"
+  engineered_numeric_columns:
+    - "avg_time_per_visit"
+    - "engagement_intensity"
+    - "is_repeat_visitor"
+    - "has_email_opt_out"
+    - "has_call_opt_out"
+  categorical_columns:
+    - "Lead Origin"
+    - "Lead Source"
+    - "Do Not Email"
+    - "Do Not Call"
+    - "Last Activity"
+    - "Country"
+    - "Specialization"
+    - "How did you hear about X Education"
+    - "What is your current occupation"
+    - "What matters most to you in choosing a course"
+    - "City"
+    - "Lead Profile"
+    - "Search"
+    - "Newspaper Article"
+    - "X Education Forums"
+    - "Newspaper"
+    - "Digital Advertisement"
+    - "Through Recommendations"
+    - "A free copy of Mastering The Interview"
+
+models:
+  cv_folds: 5
+  primary_metric: "roc_auc"
+  candidates:
+    - "logistic_regression"
+    - "decision_tree"
+    - "random_forest"
+    - "gradient_boosting"
+    - "xgboost"
+
+scoring:
+  high_potential_min: 80
+  medium_potential_min: 50
+  segments:
+    high: "High Potential"
+    medium: "Medium Potential"
+    low: "Low Potential"

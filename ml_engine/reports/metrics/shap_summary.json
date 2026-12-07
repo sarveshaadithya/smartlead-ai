@@ -1,0 +1,102 @@
+[
+  {
+    "feature": "Total Time Spent on Website",
+    "mean_abs_shap": 0.947564
+  },
+  {
+    "feature": "Last Activity_SMS Sent",
+    "mean_abs_shap": 0.594584
+  },
+  {
+    "feature": "Lead Profile_Potential Lead",
+    "mean_abs_shap": 0.328218
+  },
+  {
+    "feature": "What matters most to you in choosing a course_Better Career Prospects",
+    "mean_abs_shap": 0.273373
+  },
+  {
+    "feature": "What is your current occupation_Working Professional",
+    "mean_abs_shap": 0.261731
+  },
+  {
+    "feature": "Lead Origin_Lead Add Form",
+    "mean_abs_shap": 0.254971
+  },
+  {
+    "feature": "What matters most to you in choosing a course_Missing",
+    "mean_abs_shap": 0.187364
+  },
+  {
+    "feature": "Page Views Per Visit",
+    "mean_abs_shap": 0.176393
+  },
+  {
+    "feature": "Specialization_Missing",
+    "mean_abs_shap": 0.142964
+  },
+  {
+    "feature": "TotalVisits",
+    "mean_abs_shap": 0.135288
+  },
+  {
+    "feature": "Last Activity_Email Opened",
+    "mean_abs_shap": 0.126375
+  },
+  {
+    "feature": "Lead Origin_Landing Page Submission",
+    "mean_abs_shap": 0.112045
+  },
+  {
+    "feature": "Last Activity_Olark Chat Conversation",
+    "mean_abs_shap": 0.10111
+  },
+  {
+    "feature": "has_email_opt_out",
+    "mean_abs_shap": 0.098124
+  },
+  {
+    "feature": "avg_time_per_visit",
+    "mean_abs_shap": 0.083119
+  },
+  {
+    "feature": "Lead Profile_Student of SomeSchool",
+    "mean_abs_shap": 0.065314
+  },
+  {
+    "feature": "Lead Profile_Missing",
+    "mean_abs_shap": 0.057938
+  },
+  {
+    "feature": "What is your current occupation_Unemployed",
+    "mean_abs_shap": 0.046093
+  },
+  {
+    "feature": "Lead Origin_API",
+    "mean_abs_shap": 0.040378
+  },
+  {
+    "feature": "engagement_intensity",
+    "mean_abs_shap": 0.034812
+  },
+  {
+    "feature": "City_Missing",
+    "mean_abs_shap": 0.034529
+  },
+  {
+    "feature": "Last Activity_Converted to Lead",
+    "mean_abs_shap": 0.033709
+  },
+  {
+    "feature": "Lead Source_Welingak Website",
+    "mean_abs_shap": 0.030415
+  },
+  {
+    "feature": "Specialization_Finance Management",
+    "mean_abs_shap": 0.02979
+  },
+  {
+    "feature": "Lead Source_Direct Traffic",
+    "mean_abs_shap": 0.028622
+  }
+]
